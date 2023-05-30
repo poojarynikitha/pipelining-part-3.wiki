@@ -41,5 +41,14 @@
 * IF_ID_NPC,PC <---(if((EX_MEM_IR[opcode]==branch)&EX_MEM_cond)
 * {EX_MEM_ALUOut}
 * else{PC+1});
+* In this we are fetching the next instruction (MEM[PC]) and storing it in the IF_ID_IR (IR is the part of the IF_ID latch).
+* Then we check If EX_MEM opcode is a branch and the branch condition is true.
+* If the codition is true whatever is there in branch target address is calculated in ALUout will be assigned to both IF_ID_NPC and to PC.
+* else if it is not a branch and the branch condition is not true then PC+1 will be assigned to IF_ID_NPC and to PC.
+
+**Instruction Fetch Stage Interms of Hardware**
+
+![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/ddf2efca-cc38-43a6-9371-151778530b59)
+
 
 
