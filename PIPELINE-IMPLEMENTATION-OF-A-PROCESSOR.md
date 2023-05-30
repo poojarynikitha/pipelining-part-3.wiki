@@ -12,4 +12,13 @@
 * If we do not have the latch data will be keep changing and the process of decoding might get disturbed.
 ![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/f255bc18-f523-4491-b7da-f6341028cbfb)
 
+* consider instruction number i is coming and in the clock cycle 1 it is fetched,decoded,excecuted,mem and WB it is finished.
+* In pipelining when 1st instruction is moved from IF to ID the next instruction in the sequence can start IF,so in the time step 2 the 1st instruction 
+  is ID and the next instruction is IF.
+* In the 3rd step 1st instruction is moved to EX,second in ID and the third in IF.
+* In this way 4th will havd MEM,EX,ID and IF.
+* Fifth will have WB,MEM.EX, ID and IF.
+* So after the 5th cycle first instruction i will finish.
+* After 6th cycle instruction (i+1) will finish,and after 7th cycle instruction (i+2) will finish and so on.
+
 
