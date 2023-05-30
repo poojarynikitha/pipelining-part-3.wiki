@@ -36,6 +36,10 @@
 ## Example:
   * ID_EX_A	means	register	A	that	is	implemented	as	part	of	the	ID_EX	latch	stage.
 
-
+## (a)Micro-operations for	Pipeline Stage	IF
+* IF_ID_IR <--- Mem[PC];
+* IF_ID_NPC,PC <---(if((EX_MEM_IR[opcode]==branch)&EX_MEM_cond)
+* {EX_MEM_ALUOut}
+* else{PC+1});
 
 
