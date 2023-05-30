@@ -33,6 +33,9 @@
   * EX_MEM:	denotes	the	latch	stage	between	the	EX	and	MEM	stages.	
   * MEM_WB:	denotes	the	latch	stage	between	the	MEM	and	WB	stages.
 
+## Example:
+  * ID_EX_A	means	register	A	that	is	implemented	as	part	of	the	ID_EX	latch	stage.
+
 
 
 
