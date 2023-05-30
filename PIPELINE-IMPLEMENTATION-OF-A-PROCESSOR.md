@@ -10,5 +10,6 @@
 * When first instruction is moved from IF to ID its temporary data will be stored in latch 2 so the ID can very peacefully do the instruction decoding 
   because these data are stored in the latch and mean time the second instruction can be fetched in IF.
 * If we do not have the latch data will be keep changing and the process of decoding might get disturbed.
-![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/91fddbfc-390e-4265-8cd9-bfac09ed895d)
+![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/f255bc18-f523-4491-b7da-f6341028cbfb)
+
 
