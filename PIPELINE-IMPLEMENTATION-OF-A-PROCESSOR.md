@@ -24,6 +24,15 @@
 
 ![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/ddbb1e73-1c74-4632-9958-4be2636851bc)
 
+## Micro-operations for Pipelined MIPS32
+* Convention used:
+   * Most	of	the	temporary	registers	required	in	the	data	path	are	included	as	part	 
+       of the	inter-stage	latches.	
+  * IF_ID:	denotes	the	latch	stage	between	the	IF	and	ID	stages.	
+  * ID_EX:	denotes	the	latch	stage	between	the	ID	and	EX	stages.	
+  * EX_MEM:	denotes	the	latch	stage	between	the	EX	and	MEM	stages.	
+  * MEM_WB:	denotes	the	latch	stage	between	the	MEM	and	WB	stages.
+
 
 
 
