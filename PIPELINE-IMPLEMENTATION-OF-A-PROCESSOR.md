@@ -10,7 +10,8 @@
 * When first instruction is moved from IF to ID its temporary data will be stored in latch 2 so the ID can very peacefully do the instruction decoding 
   because these data are stored in the latch and mean time the second instruction can be fetched in IF.
 * If we do not have the latch data will be keep changing and the process of decoding might get disturbed.
-![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/f255bc18-f523-4491-b7da-f6341028cbfb)
+
+![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/7c4ff8d7-f345-4a45-9a72-c78ba0ba349b)
 
 * consider instruction number i is coming and in the clock cycle 1 it is fetched,decoded,excecuted,mem and WB it is finished.
 * In pipelining when 1st instruction is moved from IF to ID the next instruction in the sequence can start IF,so in the time step 2 the 1st instruction 
