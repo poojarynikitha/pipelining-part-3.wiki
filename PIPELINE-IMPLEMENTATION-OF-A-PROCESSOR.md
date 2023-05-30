@@ -22,4 +22,8 @@
 * So after the 5th cycle first instruction i will finish.
 * After 6th cycle instruction (i+1) will finish,and after 7th cycle instruction (i+2) will finish and so on.
 
+![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/ddbb1e73-1c74-4632-9958-4be2636851bc)
+
+
+
 
