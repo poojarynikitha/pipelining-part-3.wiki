@@ -50,5 +50,10 @@
 
 ![image](https://github.com/poojarynikitha/pipelining-part-3/assets/126642704/ddf2efca-cc38-43a6-9371-151778530b59)
 
+* Two signals are coming from the EX_MEM stage based on those signals NPC will be calculated.
+* After calculating NPC same value will be get into PC.
+* If branch condition is not true then lower input will be selected from multiplexer i.e, PC+1.
+* PC is getting updated in every cycle.
+
 
 
